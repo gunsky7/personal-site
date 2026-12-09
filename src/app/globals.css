@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0a0a0c;
+  --color-surface: #131318;
+  --color-surface-2: #1a1a22;
+  --color-hairline: #2a2a34;
+  --color-text: #f5f5f7;
+  --color-text-mute: #a1a1b0;
+  --color-text-subtle: #666674;
+  --color-accent: #b79cff;
+  --color-accent-deep: #8b5cf6;
+  --color-accent-soft: #c9b6ff;
+
+  --radius-pill: 999px;
+  --radius-card: 16px;
+  --radius-field: 8px;
+
+  --container-content: 1140px;
+  --container-wide: 1290px;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, sfmono-regular, monospace;
+
+  --text-display: clamp(2.5rem, 5.5vw, 4rem);
+  --text-page-title: clamp(2rem, 4vw, 3rem);
+  --text-section-title: clamp(1.75rem, 3vw, 2.25rem);
+  --text-eyebrow: 0.8125rem;
+
+  --tracking-eyebrow: 0.125em;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+  }
+
+  ::selection {
+    background-color: color-mix(in srgb, var(--color-accent) 30%, transparent);
+    color: var(--color-text);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .container-content,
+  .container-wide {
+    margin-inline: auto;
+    width: 100%;
+    padding-inline: 1.5rem;
+  }
+
+  .container-content {
+    max-width: calc(var(--container-content) + 5rem);
+  }
+
+  .container-wide {
+    max-width: calc(var(--container-wide) + 5rem);
+  }
+
+  @media (min-width: 768px) {
+    .container-content,
+    .container-wide {
+      padding-inline: 2.5rem;
+    }
+  }
+}
+
+@utility glow {
+  background: radial-gradient(
+    closest-side,
+    color-mix(in srgb, var(--color-accent) 14%, transparent),
+    transparent 100%
+  );
+}
