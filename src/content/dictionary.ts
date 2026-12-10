@@ -162,14 +162,14 @@ const projectsId: ProjectCard[] = [
 const en: SiteCopy = {
   meta: {
     home: {
-      title: "Gunawan Saleh — Senior Backend Engineer",
+      title: "Gunawan Saleh — Senior Software Engineer",
       description:
-        "Senior backend engineer in Bogor. Go and PHP services that move money, frontend in TypeScript and React, mobile in React Native, Java and Kotlin.",
+        "Senior software engineer in Bogor. Go and PHP services for backend, TypeScript and React for frontend, Kotlin and React Native for mobile. Open to remote and consulting.",
     },
     about: {
       title: "About — Gunawan Saleh",
       description:
-        "Ten years building backend systems for payments. Stack, experience and education.",
+        "Ten years building systems end to end: backend, web, and mobile. Stack, experience, and consulting.",
     },
     projects: {
       title: "Projects — Gunawan Saleh",
@@ -251,11 +251,11 @@ const en: SiteCopy = {
     header: {
       eyebrow: "About",
       title: "Gunawan Saleh",
-      lead: "Senior backend engineer in Bogor, Indonesia. Open to remote.",
+      lead: "Senior software engineer in Bogor, Indonesia. Open to remote roles and consulting engagements.",
     },
     opening: "Bismillāh.",
     bio: [
-      "I build backend systems. Over the past ten years, mostly at Flip, I've integrated banks and payment partners into one platform: six banks onto Indonesia's national SNAP standard, a payout service consolidating three sender banks, and a partner migration that saved IDR 2.37 billion.",
+      "I build systems end to end. Over the past ten years, mostly at Flip, I've integrated banks and payment partners into one platform: six banks onto Indonesia's national SNAP standard, a payout service consolidating three sender banks, and a partner migration that saved IDR 2.37 billion.",
       "Since September 2026 I've been at an Indonesian telco (XLSmart), rewriting a large legacy Node.js service in Go across over a hundred endpoints.",
       "I work across the full stack (Go, PHP, Node.js, Next.js, React, React Native). I care about how data moves through a system.",
     ],
@@ -339,14 +339,6 @@ const en: SiteCopy = {
           ],
         },
         {
-          title: "Freelance client work",
-          company: "Own clients",
-          period: "Completed",
-          points: [
-            "Built and still run an offline-first point-of-sale app for a neighbourhood shop; it's live and used daily. See projects.",
-          ],
-        },
-        {
           title: "Software Engineer (Android)",
           company: "Pegipegi",
           period: "Mar 2019 – Apr 2020",
@@ -399,7 +391,7 @@ const en: SiteCopy = {
     header: {
       eyebrow: "Contact",
       title: "Let's work together",
-      lead: "Senior software engineer in Bogor, Indonesia. Open to remote.",
+      lead: "Senior software engineer in Bogor, Indonesia. Open to remote roles and consulting work.",
     },
     methodsLabel: "Direct",
     methods: [
@@ -425,14 +417,14 @@ const en: SiteCopy = {
 const id: SiteCopy = {
   meta: {
     home: {
-      title: "Gunawan Saleh — Senior Backend Engineer",
+      title: "Gunawan Saleh — Senior Software Engineer",
       description:
-        "Senior backend engineer di Bogor. Membangun service Go dan PHP untuk sistem pembayaran, web dengan TypeScript dan React, serta mobile dengan React Native, Java, dan Kotlin.",
+        "Senior software engineer di Bogor. Membangun service Go dan PHP untuk sistem pembayaran, frontend TypeScript dan React, serta mobile dengan React Native, Java, dan Kotlin. Terbuka untuk remote dan konsultasi.",
     },
     about: {
       title: "Tentang — Gunawan Saleh",
       description:
-        "Sepuluh tahun membangun sistem backend pembayaran. Stack, pengalaman, dan pendidikan.",
+        "Sepuluh tahun membangun sistem dari backend sampai mobile. Stack, pengalaman, dan konsultasi.",
     },
     projects: {
       title: "Proyek — Gunawan Saleh",
@@ -514,11 +506,11 @@ const id: SiteCopy = {
     header: {
       eyebrow: "Tentang",
       title: "Gunawan Saleh",
-      lead: "Senior software engineer di Bogor, Indonesia. Terbuka untuk kerja remote atau konsultasi pembuatan produk.",
+      lead: "Senior software engineer di Bogor, Indonesia. Terbuka untuk posisi remote dan proyek konsultasi.",
     },
     opening: "Bismillāh.",
     bio: [
-      "Sepuluh tahun terakhir saya fokus membangun sistem backend, sebagian besar di Flip. Di sana saya mengintegrasikan berbagai bank dan partner pembayaran ke dalam satu platform: enam bank ke standar nasional SNAP, satu payout service yang menyatukan tiga bank pengirim, dan migrasi partner yang menghemat IDR 2,37 miliar.",
+      "Sepuluh tahun terakhir saya membangun sistem dari ujung ke ujung, sebagian besar di Flip. Di sana saya mengintegrasikan berbagai bank dan partner pembayaran ke dalam satu platform: enam bank ke standar nasional SNAP, satu payout service yang menyatukan tiga bank pengirim, dan migrasi partner yang menghemat IDR 2,37 miliar.",
       "Sejak September 2026 saya bekerja di XLSmart, menulis ulang service Node.js lama ke Go lebih dari seratus endpoint.",
       "Saya juga terbiasa mengerjakan full stack (Go, PHP, Node.js, Next.js, React, React Native). Saya selalu memperhatikan alur data di dalam sistem.",
     ],
@@ -602,14 +594,6 @@ const id: SiteCopy = {
           ],
         },
         {
-          title: "Proyek freelance",
-          company: "Klien langsung",
-          period: "Selesai",
-          points: [
-            "Membangun dan memelihara aplikasi kasir offline-first untuk toko kelontong yang aktif dipakai harian. Detailnya ada di halaman proyek.",
-          ],
-        },
-        {
           title: "Software Engineer (Android)",
           company: "Pegipegi",
           period: "Mar 2019 – Apr 2020",
@@ -662,7 +646,7 @@ const id: SiteCopy = {
     header: {
       eyebrow: "Kontak",
       title: "Mari bekerja sama",
-      lead: "Senior software engineer di Bogor, Indonesia. Terbuka untuk kerja remote atau konsultasi pembuatan produk.",
+      lead: "Senior software engineer di Bogor, Indonesia. Terbuka untuk posisi remote dan proyek konsultasi.",
     },
     methodsLabel: "Kontak langsung",
     methods: [

@@ -5,6 +5,13 @@ import { href } from "@/content/routes";
 export const siteUrl = "https://gunawansaleh.my.id";
 export const siteName = "Gunawan Saleh";
 
+export const ogImage = {
+  url: "/og.png",
+  width: 1200,
+  height: 630,
+  alt: "Gunawan Saleh — Senior Software Engineer",
+};
+
 export const rootViewport: Viewport = {
   themeColor: "#0a0a0c",
   colorScheme: "dark",
@@ -29,6 +36,13 @@ export function rootMetadata(locale: Locale): Metadata {
       locale: locale === "en" ? "en_US" : "id_ID",
       title: dictionary[locale].meta.home.title,
       description: dictionary[locale].meta.home.description,
+      images: [ogImage],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: dictionary[locale].meta.home.title,
+      description: dictionary[locale].meta.home.description,
+      images: [ogImage.url],
     },
   };
 }
@@ -50,6 +64,13 @@ export function pageMetadata(locale: Locale, page: Page): Metadata {
       locale: locale === "en" ? "en_US" : "id_ID",
       title,
       description,
+      images: [ogImage],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [ogImage.url],
     },
   };
 }
